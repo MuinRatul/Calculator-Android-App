@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="0dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight=".25"
+        android:background="#000000"
+        android:orientation="horizontal"
+        android:padding="5dp">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="fill_vertical|end"
+            android:text="@string/number"
+            android:textColor="@color/white"
+            android:textSize="55sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="0dp"
+        android:layout_weight=".10"
+        android:background="#000000"
+        android:orientation="horizontal"
+        android:padding="0dp">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="96"
+            android:background="#222021"
+            android:layout_marginRight="0dp"
+            android:layout_marginBottom="4dp">
+
+        </View>
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="#000000" />
+
+        <Button
+            android:id="@+id/btn_del"
+            style="@style/Widget.AppCompat.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="2dp"
+            android:layout_marginBottom="4dp"
+            android:layout_weight="4"
+            android:background="#222021"
+            android:gravity="center"
+            android:text="Del"
+            android:textSize="20sp"
+            app:backgroundTint="#222021" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="0dp"
+        android:layout_weight=".18"
+        android:background="#000000"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_7"
+            style="@style/Cal_Button"
+            android:layout_margin="0dp"
+            android:layout_marginRight="4dp"
+            android:background="#000000"
+            android:text="7"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_8"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:background="#48494B"
+            android:text="8"
+            app:backgroundTint="#48494B" />
+
+
+        <Button
+            android:id="@+id/btn_9"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:background="#48494B"
+            android:text="9"
+            app:backgroundTint="#48494B" />
+
+
+        <Button
+            android:id="@+id/btn_devide"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:background="#222021"
+            android:text="/"
+            app:backgroundTint="#222021" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="0dp"
+        android:layout_weight=".18"
+        android:background="#000000"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_4"
+            style="@style/Cal_Button"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="4dp"
+            android:background="#48494B"
+            android:text="4"
+            app:backgroundTint="#48494B" />
+
+        <Button
+
+            android:id="@+id/btn_5"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="0dp"
+            android:background="#FFFFFF"
+            android:text="5"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_6"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="#48494B"
+            android:text="6"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_multiply"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="#222021"
+            android:text="*"
+            app:backgroundTint="#222021" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        style="@style/Widget.AppCompat.Button"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="0dp"
+        android:layout_weight=".18"
+        android:background="#000000"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_1"
+            style="@style/Cal_Button"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="4dp"
+            android:background="#48494B"
+            android:text="1"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_2"
+            style="@style/Cal_Button"
+            android:layout_marginTop="4dp"
+            android:background="#48494B"
+            android:text="2"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_3"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="#48494B"
+            android:text="3"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_minus"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="#222021"
+            android:text="-"
+            app:backgroundTint="#222021" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="0dp"
+        android:layout_weight=".18"
+        android:background="#000000"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_dot"
+            style="@style/Cal_Button"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="4dp"
+            android:background="#48494B"
+            android:text="."
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_0"
+            style="@style/Cal_Button"
+            android:layout_marginTop="4dp"
+            android:background="#48494B"
+            android:text="0"
+            app:backgroundTint="#48494B" />
+
+        <Button
+            android:id="@+id/btn_equal"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="#48494B"
+            android:text="="
+            app:backgroundTint="#222021" />
+
+        <Button
+            android:id="@+id/btn_plus"
+            style="@style/Cal_Button"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="#222021"
+            android:text="+"
+            app:backgroundTint="#222021" />
+
+    </LinearLayout>
+
+</LinearLayout>

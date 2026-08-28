@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Practice</string>
+    <string name="text" >Enter Number</string>
+    <string name="number" >0</string>
+</resources>

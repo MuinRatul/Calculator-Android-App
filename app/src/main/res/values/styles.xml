@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Cal_Button" parent="Widget.AppCompat.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">50sp</item>
+    </style>
+</resources>
+
+
+
+<!--    style="@style/Widget.AppCompat.Button"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:layout_gravity="center"-->
+<!--    android:layout_weight="1"-->
+<!--    android:gravity="center"-->
+    <!--    android:textSize="50sp"-->
+
+<!--    android:text="5"-->
+<!--    app:backgroundTint="#48494B"-->
+<!--    android:background="#48494B"-->
+<!--    android:layout_marginLeft="0dp"-->
+<!--    android:layout_marginRight="0dp"-->
+<!--    android:layout_marginTop="4dp"/>-->
